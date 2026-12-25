@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NM MASTER QUIZ APP</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>NM MASTER QUIZ APP</h1>
+    <p>Learn • Practice • Succeed</p>
+</header>
+
+<main>
+    <section id="setup"></section>
+
+    <h2>Select Class</h2>
+    <select id="classSelect">
+        <option value="">Choose Class</option>
+        <option value="9">Class 9</option>
+        <option value="10">Class 10</option>
+        <option value="11">Class 11</option>
+        <option value="12">Class 12</option>
+    </select>
+
+    <h2>Select Subject</h2>
+    <select id="subjectSelect">
+        <option value="">Choose Subject</option>
+    </select>
+
+    <h2>Select Chapter</h2>
+    <select id="chapterSelect">
+        <option value="">Choose Chapter</option>
+    </select>
+
+    <h2>Select Language</h2>
+    <select id="languageSelect">
+        <option value="both">Hindi + English</option>
+        <option value="en">English</option>
+        <option value="hi">Hindi</option>
+    </select>
+
+    <br><br>
+    <button onclick="startQuiz()">START QUIZ</button>
+
+    <section id="quizArea" style="display:none;">
+        <h2 id="quizHeading"></h2>
+        <p id="questionNumber"></p>
+        <h3 id="questionText"></h3>
+        <div id="options"></div>
+        <p id="answerMessage"></p>
+        <button id="nextButton" onclick="nextQuestion()" disabled>
+            NEXT QUESTION
+        </button>
+        <h3 id="scoreText"></h3>
+    </section>
+
+    <section id="resultArea" style="display:none;">
+        <h2>QUIZ COMPLETED!</h2>
+        <h3 id="finalScore"></h3>
+        <h3 id="percentage"></h3>
+        <h3 id="resultMessage"></h3>
+        <button onclick="location.reload()">PLAY AGAIN</button>
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 NM MASTER QUIZ APP</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
