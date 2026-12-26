@@ -4,7 +4,7 @@ const CACHE_NAME = "nm-master-quiz-v1";
 const APP_FILES = [
   "./",
   "./index.html",
-  "./styles.css",
+  "./style.css",
   "./script.js",
   "./manifest.json"
 ];
